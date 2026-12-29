@@ -1,0 +1,145 @@
+========================================================
+  NARUTO ITEMS  /  火影忍具
+========================================================
+
+--------------------------------------------------------
+[ 螺旋丸 / RASENGAN ]
+--------------------------------------------------------
+Condense your chakra into a spinning orb and hold it in your palm.
+Hold to charge: the orb grows larger and strikes harder.
+(charging speed depends on your hitspeed)
+While held it sears nearby foes for a fraction of its power.
+The charge caps out; a fully charged orb stops growing.
+***Hold a fully charged orb for 5 more seconds and it detonates in your hands.***
+Release to hurl it: the orb flies a short distance, then bursts.
+The blast deals percentage damage scaled by your charge
+(up to 100% of max life for common foes, 20% for bosses),
+or the orb's direct damage, whichever is greater.
+It cannot reach through solid tiles, and never harms friendly NPCs.
+
+将查克拉凝聚压缩，于掌中凝成旋转的球体。
+按住蓄力：球体渐大，其威渐强。（蓄力速度受攻速影响）
+持握期间会持续灼伤周遭敌人，然仅具部分威力。
+充能有其极限，满蓄力后不再增长。
+***满蓄力后仍持续持握 5 秒，它将在你掌中炸开。***
+松手掷出：球体向前飞掠一小段距离后爆裂。
+爆炸造成与充能成正比的百分比伤害
+（寻常敌人至多 100% 最大生命，Boss 至多 20%），
+或球体本身的直接伤害，取两者中较高者。
+爆炸无法穿透实心物块，亦绝不伤及友好 NPC。
+
+
+Craft / 合成:
+  Soul of Light x3 + Soul of Night x3  @ Crystal Ball
+  光明之魂 x3 + 暗影之魂 x3，于水晶球处合成
+
+
+--------------------------------------------------------
+[ 飞雷神苦无 / HIRAISHIN KUNAI ]
+--------------------------------------------------------
+Throws out up to six ever-present hiraishin kunais.
+Press "Hiraishin teleport" to teleport to the position of the last kunai.
+Makes a noise when it hits a tile, and stays there from then on.
+Right-click to take back the last kunai thrown.
+Accidents may occur when used in narrow spaces (<= 2 * 3 tiles).
+"the sword of love"
+
+掷出最多六枚永不消失的飞雷神苦无。
+按下「飞雷神传送」，即可瞬移至最后一枚苦无所在之处。
+苦无钉中物块时会发出声响，并自此长留原地。
+右键可收回最后掷出的那一枚。
+在狭窄地带（≤2×3 格）施展有可能发生意外。
+「忍爱之剑」
+
+Craft / 合成:
+  Hallowed Bars @ Demon Altar
+  神圣锭，于恶魔祭坛合成
+
+
+--------------------------------------------------------
+[ 神威写轮眼 / KAMUI SHARINGAN ]
+--------------------------------------------------------
+***Put it in your hotbar***
+Press "Hiraishin teleport" to teleport to the position of your mouse
+with the might of kamui. (8s cooldown)
+Press "Kamui virtualization" to hide in the kamui dimension for 2s,
+making yourself immune to all damage. (4s cooldown)
+However, you can't use anything during that time.
+Press "Kamui twist" to warp reality, creating a vortex at your mouse
+that attracts nearby enemies and deals heavy percentage damage. (0.25x max life)
+You may be too weak to use it at low HP.
+Press "Kamui absorb" to absorb nearby enemies into the kamui dimension.
+This causes heavy damage to them. (3s cooldown)
+"Beyond cause and effect, the eyes of the divine realm!"
+
+***请置入快捷栏***
+按下「传送」，以神威之力瞬移至鼠标所指之处。（冷却 8 秒）
+按下「神威虚化」，遁入神威空间 2 秒，免疫一切伤害。（冷却 4 秒）
+然此期间无法施展任何攻击。
+按下「神威扭转」，扭曲现实。于鼠标处生成漩涡吸引周遭敌人，
+造成高额百分比伤害。（0.25 倍最大生命）
+生命过低时恐无力施展。
+按下「神威吸收」，将周遭敌人吸入神威空间，予以重创。（冷却 3 秒）
+「超越因果，神域之眼！」
+
+Two versions exist: (Left) has Kamui twist only,
+(Right) has virtualization + absorb only.
+另有左右两版：左版仅有「神威扭转」，右版仅有「神威虚化」与「神威吸收」。
+
+Craft / 合成:
+  Ectoplasm + Black Lens / Lens + Bloody Tear @ Demon Altar
+  灵质 + 黑色晶状体/晶状体 + 血泪，于恶魔祭坛合成
+
+
+--------------------------------------------------------
+[ 仙人模式卷轴 / SENNIN MODE SCROLL ]
+--------------------------------------------------------
+Increases your max health by 10%.
+Press "Sennin mode" to enter the sennin mode and dispel all your debuffs.
+The sennin mode greatly increases your combat stats for 42s
+(multiplies your damage, hitspeed, movespeed, defense, jump height
+and acceleration by 1.5) and increases your view range
+(right-click to zoom out).
+It also creates a shadow on your face; the colour of the shadow matches
+the dye of the accessory slot you put the scroll in.
+Turn this accessory invisible to make the shadow vanish.
+2 min cooldown.
+***DO NOT try to take off the scroll during the cooldown - the chaos of
+nature chakra and lack of training will turn you into a stone statue.***
+
+最大生命提升 10%。
+按下「仙人模式」，进入仙人模式并驱散身上一切减益。
+仙人模式下战斗属性大幅跃升，持续 42 秒
+（伤害、攻速、移速、防御、跳跃高度与加速度皆乘以 1.5），
+并扩大视野（右键可拉远视角）。
+仙人模式会于你面上凝出一道眼影，其色泽与你所置卷轴之
+配饰槽中的染料同色。
+将本配饰设为隐藏外观，眼影即散。
+冷却 2 分钟。
+***冷却期间切勿取下卷轴——自然查克拉的紊乱与修行之不足，
+将使你化为一尊石像。***
+
+Craft / 合成:
+  Soul of Light x9 + Soul of Night x9 + Ectoplasm x9 + Book @ Crystal Ball
+  光明之魂 ×9 + 暗影之魂 ×9 + 灵质 ×9 + 书，于水晶球处合成
+
+
+--------------------------------------------------------
+  Notes / 说明
+--------------------------------------------------------
+All percentage damage scales with charge, and is capped per target:
+up to 100% of max life for common enemies, 20% for bosses.
+Blasts are blocked by solid tiles and never harm friendly NPCs.
+
+所有百分比伤害均与充能成正比，且按目标设上限：
+寻常敌人至多 100% 最大生命，Boss 至多 20%。
+爆炸会被实心物块阻挡，且绝不伤及友好 NPC。
+
+Items marked "Put it in your hotbar" must be selected to use their keys.
+Turn on the mod's config to toggle knockback / pausing behaviour.
+
+标有「请置入快捷栏」的物品需选中后方可按键施展。
+可在模组配置中调整击退与定身行为。
+
+Full source and updates: see the Steam Workshop page.
+完整源码与更新：见 Steam 创意工坊页面。

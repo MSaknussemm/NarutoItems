@@ -1,0 +1,158 @@
+# This file will automatically update with entries for new content after a build and reload.
+
+Items: {
+	Ha: {
+		DisplayName: 飞雷神苦无
+		Tooltip:
+			'''
+			掷出最多六枚永不消失的飞雷神苦无。
+			按下「飞雷神传送」，即可瞬移至最后一枚苦无所在之处。
+			苦无钉中物块时会发出声响，并自此长留原地。
+			右键可收回最后掷出的那一枚。
+			在狭窄地带（≤2×3 格）施展有可能发生意外。
+			「忍爱之剑」
+			'''
+	}
+
+	Kamui: {
+		DisplayName: 神威写轮眼
+		Tooltip:
+			'''
+			***请置入快捷栏***
+			按下「传送」，以神威之力瞬移至鼠标所指之处。（冷却 8 秒）
+			按下「神威虚化」，遁入神威空间 2 秒，免疫一切伤害。（冷却 4 秒）
+			然此期间无法施展任何攻击。
+			按下「神威扭转」，扭曲现实。于鼠标处生成漩涡吸引周遭敌人，
+			造成高额百分比伤害。（0.25 倍最大生命）
+			生命过低时恐无力施展。
+			按下「神威吸收」，将周遭敌人吸入神威空间，予以重创。（冷却 3 秒）
+			「超越因果，神域之眼！」
+			'''
+	}
+
+	S: {
+		Tooltip:
+			'''
+			最大生命提升 10%。
+			按下「仙人模式」，进入仙人模式并驱散身上一切减益。
+			仙人模式下战斗属性大幅跃升，持续 42 秒
+			（伤害、攻速、移速、防御、跳跃高度与加速度皆乘以 1.5），
+			并扩大视野（右键可拉远视角）。
+			仙人模式会于你面上凝出一道眼影，其色泽与
+			你所置卷轴之配饰槽中的染料同色。
+			将本配饰设为隐藏外观，眼影即散。
+			冷却 2 分钟。
+			***冷却期间切勿取下卷轴——自然查克拉的紊乱与修行之不足，
+			将使你化为一尊石像***
+			'''
+		DisplayName: 仙人模式卷轴
+	}
+
+	KamuiL: {
+		DisplayName: 神威写轮眼（左）
+		Tooltip:
+			'''
+			***请置入快捷栏***
+			按下「传送」，以神威之力瞬移至鼠标所指之处。（冷却 8 秒）
+			按下「神威扭转」，扭曲现实。于鼠标处生成漩涡吸引周遭敌人，
+			造成高额百分比伤害。（0.25 倍最大生命）
+			生命过低时恐无力施展。
+			「超越因果，神域之眼！」
+			'''
+	}
+
+	KamuiR: {
+		DisplayName: 神威写轮眼（右）
+		Tooltip:
+			'''
+			***请置入快捷栏***
+			按下「传送」，以神威之力瞬移至鼠标所指之处。（冷却 8 秒）
+			按下「神威虚化」，遁入神威空间 2 秒，免疫一切伤害。（冷却 4 秒）
+			然此期间无法施展任何攻击。
+			按下「神威吸收」，将周遭敌人吸入神威空间，予以重创。（冷却 3 秒）
+			「超越因果，神域之眼！」
+			'''
+	}
+
+	l: {
+		DisplayName: 螺旋丸
+		Tooltip:
+			'''
+			将查克拉凝聚压缩，于掌中凝成旋转的球体。
+			按住蓄力：球体渐大，其威渐强。
+			（蓄力速度受攻速影响）
+			持握期间会可以攻击周遭敌人，然仅具部分威力。
+			充能有其极限，满蓄力后不再增长。
+			***满蓄力后仍持续持握 5 秒，它将在你掌中炸开。***
+			松手掷出：球体向前飞掠一小段距离后爆裂。
+			爆炸造成与充能成正比的百分比伤害
+			（寻常敌人至多 100% 最大生命，Boss 至多 20%），
+			或球体本身的直接伤害，取两者中较高者。
+			爆炸无法穿透实心物块，亦绝不伤及友好 NPC。
+			'''
+	}
+}
+
+Projectiles: {
+	Hi.DisplayName: 飞雷神苦无
+	Hj.DisplayName: 飞雷神苦无·影
+	Ki.DisplayName: 神威漩涡
+	Kj.DisplayName: 神威虚影
+	Kl.DisplayName: 神威吸收
+	Hi1.DisplayName: 飞雷神苦无·壹
+	Hi2.DisplayName: 飞雷神苦无·贰
+	Hi3.DisplayName: 飞雷神苦无·叁
+	Hi4.DisplayName: 飞雷神苦无·肆
+	Hi5.DisplayName: 飞雷神苦无·伍
+	Hi6.DisplayName: 飞雷神苦无·陆
+	Kl1.DisplayName: 神威吸收·壹
+	Kl11.DisplayName: 神威吸收·贰
+	lsg.DisplayName: 螺旋丸
+	RasenganExplosion.DisplayName: 螺旋丸·爆
+}
+
+Buffs: {
+	K0: {
+		DisplayName: 神威免疫
+		Description: 藏身于神威空间之中。
+	}
+
+	R: {
+		DisplayName: 传送冷却
+		Description: 查克拉不足！
+	}
+
+	S2: {
+		Description:
+			'''
+			***冷却期间切勿取下卷轴——自然查克拉的紊乱与修行之不足，
+			将使你化为一尊石像***
+			'''
+		DisplayName: 仙人模式冷却
+	}
+
+	S1: {
+		Description:
+			'''
+			仙人模式大幅提升战斗属性
+			（伤害、攻速、移速、防御、跳跃高度与加速度皆乘以 1.5），
+			并扩大视野（右键可拉远视角）。
+			你能感到自然查克拉在体内奔涌。
+			'''
+		DisplayName: 仙人模式
+	}
+
+	K00: {
+		DisplayName: 神威空间冷却
+		Description: 此术岂能时时施展！
+	}
+}
+
+Keybinds: {
+	"Hiraishin teleport.DisplayName": 飞雷神传送
+	"Kamui virtualization.DisplayName": 神威虚化
+	"Kamui teleport.DisplayName": 神威传送
+	"Kamui twist.DisplayName": 神威扭转
+	"Sennin mode.DisplayName": 仙人模式
+	"Kamui absorb.DisplayName": 神威吸收
+}

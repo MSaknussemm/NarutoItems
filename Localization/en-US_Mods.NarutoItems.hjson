@@ -1,0 +1,166 @@
+# This file will automatically update with entries for new content after a build and reload.
+
+Items: {
+	Ha: {
+		DisplayName: Hiraishin Kunai
+		Tooltip:
+			'''
+			Throws out up to six ever-present hiraishin kunais.
+			You can press "Hiraishin teleport" to teleport to the position of the last kunai.
+			Makes a noise when it hits a tile, and stays there from then on.
+			Right-click to take back the last kunai thrown.
+			Accidents may occur when used in narrow spaces (<= 2 * 3 tiles).
+			"the sword of love"
+			'''
+	}
+
+	Kamui: {
+		DisplayName: Kamui Sharingan
+		Tooltip:
+			'''
+			***Put it in your hotbar***
+			Press "Hiraishin teleport" to teleport to the position of your mouse
+			with the might of kamui. (8s cooldown)
+			Press "Kamui virtualization" to hide in the kamui dimension for 2s,
+			making yourself immune to all damage. (4s cooldown)
+			However, you can't use anything during that time.
+			Press "Kamui twist" to warp reality. This creates a vortex at your mouse
+			and attracts nearby enemies, dealing heavy percentage damage. (0.25x max life)
+			You may be too weak to use it at low HP.
+			Press "Kamui absorb" to absorb nearby enemies into the kamui dimension.
+			This causes heavy damage to them. (3s cooldown)
+			"Beyond cause and effect, the eyes of the divine realm!"
+			'''
+	}
+
+	S: {
+		Tooltip:
+			'''
+			Increases your max health by 10%.
+			Press "Sennin mode" to enter the sennin mode and dispel all your debuffs.
+			The sennin mode greatly increases your combat stats for 42s
+			(multiplies your damage, hitspeed, movespeed, defense, jump height and acceleration by 1.5)
+			and increases your view range (right-click to zoom out).
+			The sennin mode will also create a shadow on your face; the colour of the shadow is related
+			to the dye of the accessory slot you put the scroll in.
+			Turn this accessory invisible to make the shadow vanish.
+			2 min cooldown.
+			***DO NOT try to take off the scroll during the cooldown, this will turn you into
+			a stone statue on account of the chaos of nature chakra and lack of training***
+			'''
+		DisplayName: Sennin mode scroll
+	}
+
+	KamuiL: {
+		DisplayName: Kamui Sharingan (Left)
+		Tooltip:
+			'''
+			***Put it in your hotbar***
+			Press "Hiraishin teleport" to teleport to the position of your mouse
+			with the might of kamui. (8s cooldown)
+			Press "Kamui twist" to warp reality. This creates a vortex at your mouse
+			and attracts nearby enemies, dealing heavy percentage damage. (0.25x max life)
+			You may be too weak to use it at low HP.
+			"Beyond cause and effect, the eyes of the divine realm!"
+			'''
+	}
+
+	KamuiR: {
+		DisplayName: Kamui Sharingan (Right)
+		Tooltip:
+			'''
+			***Put it in your hotbar***
+			Press "Hiraishin teleport" to teleport to the position of your mouse
+			with the might of kamui. (8s cooldown)
+			Press "Kamui virtualization" to hide in the kamui dimension for 2s,
+			making yourself immune to all damage. (4s cooldown)
+			However, you can't use anything during that time.
+			Press "Kamui absorb" to absorb nearby enemies into the kamui dimension.
+			This causes heavy damage to them. (3s cooldown)
+			"Beyond cause and effect, the eyes of the divine realm!"
+			'''
+	}
+
+	l: {
+		DisplayName: Rasengan
+		Tooltip:
+			'''
+			Creates a spiralling orb of condensed chakra, held in your hand.
+			Hold to charge: the orb grows larger and strikes harder.
+			(charging speed depends on your hitspeed)
+			While held it sears nearby foes for a fraction of its power.
+			The charge caps out; a fully charged orb stops growing.
+			***Hold a fully charged orb for 5 more seconds and it detonates in your hands.***
+			Release to hurl it: the orb flies a short distance, then bursts.
+			The blast deals percentage damage scaled by your charge
+			(up to 100% of max life for common foes, 20% for bosses),
+			or the orb's direct damage, whichever is greater.
+			It cannot reach through solid tiles, and never harms friendly NPCs.
+
+			'''
+	}
+}
+
+Projectiles: {
+	Hi.DisplayName: Hiraishin Kunai
+	Hj.DisplayName: Hiraishin Kunai (Shadow)
+	Ki.DisplayName: Kamui Vortex
+	Kj.DisplayName: Kamui Phantasm
+	Kl.DisplayName: Kamui Absorb
+	Hi1.DisplayName: Hiraishin Kunai I
+	Hi2.DisplayName: Hiraishin Kunai II
+	Hi3.DisplayName: Hiraishin Kunai III
+	Hi4.DisplayName: Hiraishin Kunai IV
+	Hi5.DisplayName: Hiraishin Kunai V
+	Hi6.DisplayName: Hiraishin Kunai VI
+	Kl1.DisplayName: Kamui Absorb I
+	Kl11.DisplayName: Kamui Absorb II
+	lsg.DisplayName: Rasengan
+	RasenganExplosion.DisplayName: Rasengan Blast
+}
+
+Buffs: {
+	K0: {
+		DisplayName: Kamui Immunity
+		Description: Hidden in the kamui dimension.
+	}
+
+	R: {
+		DisplayName: Teleport cooldown
+		Description: Chakra limited!
+	}
+
+	S2: {
+		Description:
+			'''
+			***DO NOT try to take off the scroll during the cooldown, this will turn you into
+			a stone statue on account of the chaos of nature chakra and lack of training***
+			'''
+		DisplayName: Sennin mode cooldown
+	}
+
+	S1: {
+		Description:
+			'''
+			The sennin mode greatly increases your combat stats
+			(multiplies your damage, hitspeed, movespeed, defense, jump height and acceleration by 1.5)
+			and increases your view range (right-click to zoom out).
+			You can feel the surge of the nature chakra inside.
+			'''
+		DisplayName: Sennin mode
+	}
+
+	K00: {
+		DisplayName: Kamui dimension cooldown
+		Description: YOU CANNOT USE IT ALL THE TIME!
+	}
+}
+
+Keybinds: {
+	"Hiraishin teleport.DisplayName": Hiraishin teleport
+	"Kamui virtualization.DisplayName": Kamui virtualization
+	"Kamui teleport.DisplayName": Kamui teleport
+	"Kamui twist.DisplayName": Kamui twist
+	"Sennin mode.DisplayName": Sennin mode
+	"Kamui absorb.DisplayName": Kamui absorb
+}
